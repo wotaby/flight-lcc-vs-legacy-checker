@@ -1,0 +1,11 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans",sans-serif;background:#f4f6fa;color:#1a2233;line-height:1.6}
+header{background:#1d3557;color:#fff;padding:16px}h1{margin:0;font-size:1.3rem}header p{margin:4px 0 0;font-size:.85rem}
+main{max-width:640px;margin:0 auto;padding:12px}.card{background:#fff;border-radius:10px;padding:14px;margin:12px 0;box-shadow:0 1px 3px #0002}
+h2{font-size:1.05rem;margin:0 0 8px}label{display:block;margin:8px 0;font-size:.9rem}select,input{width:100%;padding:8px;font-size:1rem;margin-top:2px;border:1px solid #bbc;border-radius:6px}
+.badge{font-size:.7rem;padding:2px 6px;border-radius:10px;background:#ffe9a8;color:#6b4a00;font-weight:normal}.note{font-size:.8rem;color:#556}
+.route{border:2px solid #dde;border-radius:8px;padding:10px;margin:8px 0}.route.best{border-color:#2a9d4b;background:#effaf2}.route.na{opacity:.5}
+.route h3{margin:0 0 4px;font-size:1rem}.route table{width:100%;font-size:.85rem;border-collapse:collapse}.route td:last-child{text-align:right}.total{font-weight:bold;font-size:1.1rem}
+.best-badge{background:#2a9d4b;color:#fff;border-radius:10px;padding:1px 8px;font-size:.75rem;margin-left:6px}
+.alert{background:#fff0f0;border-left:4px solid #d33;padding:8px;margin:8px 0;font-size:.9rem}.risk{background:#fff8e6;border-left:4px solid #e0a000;padding:8px;font-size:.85rem}
+pre{white-space:pre-wrap;background:#f0f2f7;padding:8px;border-radius:6px;font-size:.85rem}button{background:#1d3557;color:#fff;border:0;border-radius:6px;padding:10px 14px;font-size:1rem}
+.disclaimer,footer{font-size:.75rem;color:#556;padding:8px 12px;max-width:640px;margin:0 auto}

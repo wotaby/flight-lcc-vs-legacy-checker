@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LCC逆転トラップチェッカー｜LCC vs スカイメイト/ANAユース vs 早割</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>LCC逆転トラップチェッカー</h1>
+<p>卒業旅行・帰省の航空券「実質総コスト」を3ルートで比較</p></header>
+<main>
+<section class="card"><h2>基本条件</h2>
+<label>旅程 <select id="trip"><option value="round" selected>往復</option><option value="oneway">片道</option></select></label>
+<label>年齢区分 <select id="age"><option value="u25" selected>25歳以下（学生/U25）</option><option value="o26">26歳以上</option></select></label>
+<label>JALカード（保有/発行予定） <select id="jalcard"><option value="no" selected>なし</option><option value="yes">あり</option></select></label>
+<label>路線プリセット <select id="route"></select></label>
+</section>
+<section class="card"><h2>運賃入力 <span class="badge ref">参考目安（2026年12月時点）</span></h2>
+<p class="note">以下は参考サンプルです。実際の検索結果で必ず上書きしてください（片道あたり）。</p>
+<label>ルートA LCC航空会社 <select id="airline"><option value="peach">Peach ミニマム</option><option value="jetstar">Jetstar Starter</option><option value="custom">カスタム</option></select></label>
+<label>ルートA LCC表示運賃（円/片道） <input type="number" id="fareA" value="5980" min="0"></label>
+<label>ルートB 大手早割運賃（円/片道） <input type="number" id="fareB" value="12800" min="0"></label>
+<label>ルートC 種別 <select id="kindC"><option value="skymate">JALスカイメイト</option><option value="jalcard">JALカードスカイメイト（-1,100円/区間）</option><option value="ana">ANAユース</option></select></label>
+<label>ルートC 運賃（円/片道） <input type="number" id="fareC" value="14520" min="0"></label>
+</section>
+<section class="card"><h2>荷物・オプション・空港アクセス</h2>
+<label>荷物 <select id="bag"><option value="none">機内持ち込み7kg以内のみ</option><option value="both" selected>預け荷物1個（往復）</option><option value="return">復路のみ預け荷物</option></select></label>
+<label>座席指定 <select id="seat"><option value="any" selected>おまかせ（無料）</option><option value="want">希望する</option></select></label>
+<label>LCC空港アクセス費（円/片道・参考目安） <input type="number" id="accLcc" value="1500" min="0"></label>
+<label>大手空港アクセス費（円/片道・参考目安） <input type="number" id="accLeg" value="600" min="0"></label>
+<p class="note">受託手荷物・座席指定の料金は <span class="badge ref">参考目安（2026年12月時点）</span> です。上書き可：</p>
+<label>LCC受託手荷物 事前購入（円/区間） <input type="number" id="bagFee" value="2000" min="0"></label>
+<label>LCC座席指定（円/区間） <input type="number" id="seatFee" value="800" min="0"></label>
+</section>
+<section class="card" id="result"><h2>結果</h2><div id="cards"></div><div id="alerts"></div><div id="risk"></div></section>
+<section class="card"><h2>事前準備チェックリスト</h2><pre id="checklist"></pre><button id="copy">1クリックでコピー</button><span id="copied"></span></section>
+</main>
+<footer><p class="disclaimer">免責：本ツールの運賃・手数料・空港アクセス費はすべて「参考目安（2026年12月時点）」であり、実際の価格は日次・路線・時期で変動します。購入前に必ず各社公式サイトで確認してください。スカイメイト/ANAユースは当日空席がある場合のみで、年末年始・連休は満席リスクがあります。</p></footer>
+<script src="app.js"></script>
+</body>
+</html>
